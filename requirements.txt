@@ -1,0 +1,29 @@
+# Core dependencies for AI Legal Assistant
+langchain
+langchain-community
+langchain-cohere
+langchain-text-splitters
+
+# Vector Database and Embeddings
+faiss-cpu
+cohere
+
+# Document Processing
+pypdf2
+python-docx
+pandas
+
+# Web Framework
+flask
+flask-cors
+
+# Web Search (Fallback)
+tavily-python
+
+# Utilities
+python-dotenv
+uuid
+typing-extensions
+
+# Optional: For Streamlit interface (if needed later)
+streamlit

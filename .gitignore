@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment file
+.env
+
+# Logs
+logs/
+*.log
+
+# User uploads
+# uploads/
+# data/uploads/
+
+
+ailegal/
+data/
+
+# OS specific
+.DS_Store
+Thumbs.db
